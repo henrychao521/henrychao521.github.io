@@ -151,6 +151,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/camera-looks/',
     gradient: 'from-stone-800 via-amber-800 to-red-800',
   },
+  'island-rush': {
+    theme: 'sim', featured: true, emoji: '🛵',
+    title: '島嶼疾馳 — 臺灣風開放世界賽車',
+    blurb: '在騎樓老街、濱海公路和山道髮夾彎之間自由開車：車輛物理自己寫，車流會停紅燈、跟車，也能開自動駕駛看它怎麼開。車庫可以買車、改引擎輪胎煞車，參加街道賽賺金幣；車上電台有三個頻道、30 首 AI 生成的歌曲。車名、車款皆為虛構。電腦瀏覽器直接玩，iPhone App 製作中。',
+    tags: ['自寫車輛物理', '車流與自動駕駛', '車庫改裝與街道賽', '車上電台（AI 生成音樂）'],
+    demo: 'https://henrychao521.github.io/island-rush/game/',
+    gradient: 'from-teal-600 via-sky-700 to-slate-900',
+  },
   'terrain-gp': {
     theme: 'sim', featured: true, emoji: '🏎️',
     title: 'Terrain GP — 開著方程式賽車跑臺北街道',
@@ -280,6 +288,7 @@ const FEATURED_ORDER = [
   'k230-workshop-tools',
   'pedometer-lab',
   'terrain-gp',
+  'island-rush',
   'camera-looks',
   'x5-roomtour-viewer',
   'home-econ-3dgs-sunlight',
