@@ -1,5 +1,28 @@
 [
   {
+    "slug": "2026-12-04-amb82-ota-flash",
+    "title": "[完整教學] AMB82-MINI 只用 USB 燒一次，之後全班用 Wi-Fi 無線燒錄",
+    "date": "2026-12-04",
+    "excerpt": "AMB82-MINI 每次燒錄都要接 USB、按兩顆鍵，一班十幾塊板子根本上不了課。這篇整理我的做法：每塊板子用 USB 燒一次基礎程式，之後學生開網頁貼程式、按一個鈕，就經 Wi-Fi 燒進去。附官方資料整理、建議學習順序、踩過的坑和還沒實測的部分。",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-amb82-ota.jpg",
+    "tags": [
+      "AMB82-MINI",
+      "Realtek",
+      "Ameba",
+      "OTA",
+      "無線燒錄",
+      "Arduino",
+      "教學流程",
+      "失敗路徑"
+    ],
+    "level": "⭐⭐ 中階",
+    "hours": "閱讀約 12 分鐘",
+    "category": "專案分享",
+    "order": 1,
+    "maker": true
+  },
+  {
     "slug": "2026-11-03-kindle-eink-dashboard",
     "title": "[完整教學] 把抽屜裡的舊 Kindle 改造成電子紙天氣時鐘：JoJo 跟著真實天氣散步",
     "date": "2026-11-03",
