@@ -247,6 +247,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/token-meter/',
     gradient: 'from-slate-900 via-emerald-700 to-cyan-700',
   },
+  'skycam': {
+    theme: 'maker', featured: true, emoji: '🌇',
+    title: '天空日記相機 — 每天自動幫天空拍照的小開發板',
+    blurb: '用拇指大的 Seeed XIAO ESP32-S3 Sense 定時拍天空：白天每 10 分鐘一張，傍晚每分鐘一張並加拍暗曝光找太陽位置。程式用瀏覽器就能燒進板子，不必安裝軟體；電腦上的「天空日記觀察站」（Windows／Mac）會同步照片，畫出太陽軌跡圖和天空色條，還有夕陽、植物生長、月亮、雲量、影子五個觀察主題。附 3D 列印外殼、原始程式與製作說明。',
+    tags: ['XIAO ESP32-S3 Sense', '網頁燒錄', '太陽軌跡與天空色條', '3D 列印外殼'],
+    demo: 'https://henrychao521.github.io/skycam/',
+    gradient: 'from-sky-800 via-orange-500 to-amber-300',
+  },
   'k230-workshop-tools': {
     theme: 'maker', featured: true, emoji: '🛠️',
     title: '工坊工具辨識 — K230 AI 相機的資料收集工具鏈',
@@ -285,6 +293,7 @@ const FEATURED_ORDER = [
   'esp32-ai-lab',
   'aware-watch',
   'token-meter',
+  'skycam',
   'k230-workshop-tools',
   'pedometer-lab',
   'terrain-gp',
