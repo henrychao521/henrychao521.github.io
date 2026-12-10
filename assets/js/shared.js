@@ -255,6 +255,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/skycam/',
     gradient: 'from-sky-800 via-orange-500 to-amber-300',
   },
+  'amb82-pantilt-cam': {
+    theme: 'maker', featured: true, emoji: '🎥',
+    title: 'AMB82-MINI 開放式雲台相機 — 多台對時、同時開錄',
+    blurb: '一塊 AMB82-MINI、兩顆 SG90 和三個 3D 列印零件做成會轉頭的 Wi-Fi 相機。多台在同一個區網對時後同一時刻開錄、定時拍攝，物件偵測與追蹤都在板子上跑。附列印檔、韌體、電腦版程式與教學。',
+    tags: ['AMB82-MINI', 'SG90 雲台', '板上物件追蹤', '3D 列印'],
+    demo: 'https://henrychao521.github.io/amb82-pantilt-cam/',
+    gradient: 'from-emerald-800 via-teal-600 to-slate-700',
+  },
   'k230-workshop-tools': {
     theme: 'maker', featured: true, emoji: '🛠️',
     title: '工坊工具辨識 — K230 AI 相機的資料收集工具鏈',
@@ -294,6 +302,7 @@ const FEATURED_ORDER = [
   'aware-watch',
   'token-meter',
   'skycam',
+  'amb82-pantilt-cam',
   'k230-workshop-tools',
   'pedometer-lab',
   'terrain-gp',
