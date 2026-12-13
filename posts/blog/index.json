@@ -1,5 +1,27 @@
 [
   {
+    "slug": "2026-12-13-edgexpert-64gb-part1",
+    "title": "[實測筆記] 借測 MSI EdgeXpert 64GB：從新手說明到專業版實測，跟 Mac Studio 怎麼分工？",
+    "date": "2026-12-13",
+    "excerpt": "最近借到一台 MSI EdgeXpert 64GB（NVIDIA GB10）桌上型 AI 主機，拿自己真實的教學與創作專案從頭測到尾。前半段用新手說明聊它能幫老師做什麼，後半段附上專業版實測數據、跟 Mac Studio M4 Max 的分工方式，還有我踩過的五個大坑。",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part1.jpg",
+    "tags": [
+      "MSI EdgeXpert",
+      "NVIDIA GB10",
+      "64GB",
+      "Mac Studio",
+      "地端AI",
+      "3DGS",
+      "照片轉3D",
+      "失敗路徑"
+    ],
+    "level": "⭐⭐ 中階",
+    "hours": "閱讀約 15 分鐘",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
     "slug": "2026-12-04-amb82-ota-flash",
     "title": "[完整教學] AMB82-MINI 只用 USB 燒一次，之後全班用 Wi-Fi 無線燒錄",
     "date": "2026-12-04",
