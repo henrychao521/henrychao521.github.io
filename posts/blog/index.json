@@ -1,5 +1,65 @@
 [
   {
+    "slug": "2026-12-14-edgexpert-64gb-part2",
+    "title": "[實測筆記] 借測 MSI EdgeXpert 64GB（第二篇）：開箱散熱、踩坑實錄與本機生圖三方檢查",
+    "date": "2026-12-14",
+    "excerpt": "借測 MSI EdgeXpert 64GB 的第二篇筆記！整理開箱與進風口被擋住的散熱教訓、從重灌到 ARM64 裝軟體的踩坑流程，還有 80 張本機生圖加上三個 AI 檢查者的對答案實錄。",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part2.jpg",
+    "tags": [
+      "MSI EdgeXpert",
+      "NVIDIA GB10",
+      "AI 實測",
+      "散熱",
+      "生圖"
+    ],
+    "level": "⭐⭐ 中階",
+    "hours": "閱讀約 12 分鐘",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
+    "slug": "2026-12-14-edgexpert-64gb-review-part1-en",
+    "title": "[Hands-On Notes] Testing a Loaner MSI EdgeXpert 64GB: From Beginner's Guide to In-Depth Results, and How It Splits Work with a Mac Studio",
+    "date": "2026-12-14",
+    "excerpt": "I recently got to borrow an MSI EdgeXpert 64GB (NVIDIA GB10) desktop AI system and put it through its paces using my own real teaching and creative projects. The first half is a Beginner's Guide on what it can do for teachers, while the second half dives into In-Depth Results, how I split workloads with a Mac Studio M4 Max, and five major pitfalls I ran into.",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part1.jpg",
+    "tags": [
+      "MSI EdgeXpert",
+      "NVIDIA GB10",
+      "64GB",
+      "Mac Studio",
+      "Local AI",
+      "3DGS",
+      "Photo-to-3D",
+      "Lessons Learned"
+    ],
+    "level": "⭐⭐ Intermediate",
+    "hours": "~15 min read",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
+    "slug": "2026-12-14-edgexpert-64gb-review-part2-en",
+    "title": "[Lab Notes] Testing a Loaner MSI EdgeXpert 64GB (Part 2): Unboxing & Thermals, Setup Pitfalls, and Local Image Generation with Three AI Reviewers",
+    "date": "2026-12-14",
+    "excerpt": "Part 2 of my loaner MSI EdgeXpert 64GB notes! Covering unboxing and a blocked-intake thermal lesson, troubleshooting everything from OS reinstall to ARM64 software builds, plus 80 locally generated images cross-checked by three AI reviewers.",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part2.jpg",
+    "tags": [
+      "MSI EdgeXpert",
+      "NVIDIA GB10",
+      "AI Benchmarks",
+      "Thermal",
+      "Image Generation"
+    ],
+    "level": "⭐⭐ Intermediate",
+    "hours": "~12 min read",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
     "slug": "2026-12-13-edgexpert-64gb-part1",
     "title": "[實測筆記] 借測 MSI EdgeXpert 64GB：從新手說明到專業版實測，跟 Mac Studio 怎麼分工？",
     "date": "2026-12-13",
