@@ -18,7 +18,7 @@ translation_of: "2026-12-14-edgexpert-64gb-part2"
 
 Since Part 1 went live, I've finished organizing the unboxing and thermal tests, setup pitfalls, the updated Episode 4 video, and the full report on local image generation with three AI reviewers. This post brings all four together in one place!
 
-Upfront disclosure: this MSI EdgeXpert 64GB (NVIDIA GB10) **is a loaner unit, not a sponsored post**. MSI has not yet announced an official price for the 64GB edition, so I won't guess at pricing here. Also, the narration in the English videos below uses the Microsoft Edge neural voice "Andrew" (an AI voice, not my own voice); the images, video clips, and background music produced in the Episode 4 tests, as well as the story illustrations in this post, are also AI-generated.
+Upfront disclosure: this MSI EdgeXpert 64GB (NVIDIA GB10) **is a loaner unit, not a sponsored post**. No official price has been announced for the 64GB edition, so I won't guess at pricing here. Also, the narration in the English videos below uses the Microsoft Edge neural voice "Andrew" (an AI voice, not my own voice); the images, video clips, and background music produced in the Episode 4 tests, as well as the story illustrations in this post, are also AI-generated.
 
 ## Beginner's Guide
 
