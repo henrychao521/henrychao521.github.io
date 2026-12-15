@@ -1,5 +1,47 @@
 [
   {
+    "slug": "2026-12-15-edgexpert-64gb-part3",
+    "title": "[實測筆記] 借測 MSI EdgeXpert 64GB（第三篇）：照片轉 3D 六模型實測與 3DGS 空間掃描",
+    "date": "2026-12-15",
+    "excerpt": "借測 MSI EdgeXpert 64GB 第三篇：拿同一批 16 張照片實測 Hunyuan3D 2.1、Hi3D、Direct3D-V3、Idol、PiXal3D、Grog3D 的速度、記憶體與形狀判讀，外加家政教室 3DGS 重建重點與踩坑紀錄。",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part3.jpg",
+    "tags": [
+      "EdgeXpert",
+      "GB10",
+      "3D生成",
+      "3DGS",
+      "生活科技",
+      "實測筆記"
+    ],
+    "level": "⭐⭐ 中階",
+    "hours": "閱讀約 12 分鐘",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
+    "slug": "2026-12-15-edgexpert-64gb-review-part3-en",
+    "title": "[Lab Notes] Testing a Loaner MSI EdgeXpert 64GB (Part 3): Six Photo-to-3D Models and a 3DGS Classroom Scan",
+    "date": "2026-12-15",
+    "excerpt": "Testing six single-photo-to-3D models (Hunyuan3D 2.1, Hi3D, Direct3D-V3, Idol, PiXal3D, Grog3D) plus 3DGS home economics classroom scans on a borrowed MSI EdgeXpert 64GB.",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part3.jpg",
+    "tags": [
+      "EdgeXpert",
+      "NVIDIA GB10",
+      "Photo-to-3D",
+      "3DGS",
+      "Hunyuan3D",
+      "Hi3D",
+      "3D Modeling",
+      "AI Tools"
+    ],
+    "level": "⭐⭐ Intermediate",
+    "hours": "~15 min read",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
     "slug": "2026-12-14-edgexpert-64gb-part2",
     "title": "[實測筆記] 借測 MSI EdgeXpert 64GB（第二篇）：開箱散熱、踩坑實錄與本機生圖三方檢查",
     "date": "2026-12-14",
