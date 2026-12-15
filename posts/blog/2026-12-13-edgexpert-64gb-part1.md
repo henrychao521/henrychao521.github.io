@@ -172,7 +172,7 @@ maker: false
 **我的判讀**
 這輪測完剛好打破「貴或 CUDA 就一定全贏」的迷思。前處理 COLMAP 交給 EdgeXpert 快到飛起來，但想追求接最多張照片時，CPU 版反而穩；想要有深度正則的精細模型用 `gsplat`，如果只是要快速產出網頁逛街版，Mac Studio 跑 Brush 反而更快！另外步數跑再多，天花板還是決定在「當初拍照有沒有把死角拍齊」，沒拍到的角度一旦飛過去就是滿畫面雜點。
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/QhnKmwuhHd4" title="EdgeXpert 借測：照片轉 3D 與教室 3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/5ASTL6HkFwE" title="EdgeXpert 借測：照片轉 3D 與教室 3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
 
 ---
 

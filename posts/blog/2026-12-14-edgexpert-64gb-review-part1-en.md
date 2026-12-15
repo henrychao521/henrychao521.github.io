@@ -172,7 +172,7 @@ This round neatly debunks the myth that "more expensive or CUDA always wins ever
 
 *Video (narrated in Chinese; the charts and numbers match this post):*
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/QhnKmwuhHd4" title="EdgeXpert 借測：照片轉 3D 與教室 3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/xVk_g7a0DOo" title="EdgeXpert 借測：照片轉 3D 與教室 3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
 
 ---
 
