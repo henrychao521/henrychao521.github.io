@@ -64,7 +64,7 @@ Because it is reconstructed from real photographs rather than guessed by AI, you
 
 Here is the updated Episode 5 (v3) walkthrough combining the six photo-to-3D models and the 3DGS classroom tests. Note that the English narration uses an AI voice ("Andrew", not my own voice), the 3D object outputs shown are AI-generated, and the quiet piano track at the end is AI-generated music made right on the EdgeXpert using ACE-Step 1.5.
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/FLZPjdJI_A0" title="EdgeXpert 64GB Hands-on | 3D: Six Photo-to-3D Models + 3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/xVk_g7a0DOo" title="EdgeXpert 64GB Hands-on | 3D: Six Photo-to-3D Models + 3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
 
 ## In-Depth Results
 

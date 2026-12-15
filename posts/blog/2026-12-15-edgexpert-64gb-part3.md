@@ -49,7 +49,7 @@ maker: false
 
 先來看一下重新剪輯的第五集影片（提醒一下，影片旁白是用 AI 語音的中文「曉臻」與英文「Andrew」配的，不是我本人的聲音；片尾配樂也是直接在 EdgeXpert 上用 ACE-Step 1.5 生成的 AI 音樂喔！）：
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/FYU46-ENf7c" title="EdgeXpert 64GB 實測｜3D：照片轉 3D 六個模型比較＋3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/5ASTL6HkFwE" title="EdgeXpert 64GB 實測｜3D：照片轉 3D 六個模型比較＋3DGS" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
 
 ## 專業版：照片轉 3D 六模型實測與 3DGS 重點
 
