@@ -48,7 +48,7 @@ What about the other four models? **Direct3D-V3** is the steadiest standalone ne
 In the classroom, students love taking a quick snapshot of whatever is on their desk and expecting magic. After watching six models fail on the same kinds of pictures, my shooting checklist is dead simple:
 
 - **One object at a time.** If a desk has ten items on it, background removal only keeps a cup or two in front, or turns the whole table into a tilted slab.
-- **Put it down—do not hold it in your hand.** Every single model treated my fingers as part of the 3D-printed part or turned the whole hand-held object into a blob.
+- **Put it down—do not hold it in your hand.** Every single model treated my fingers as part of the object or turned the whole hand-held object into a blob.
 - **Shoot from the side or at a three-quarter angle.** Straight top-down shots (like looking down into a bowl of noodle soup) trick some models into turning camera perspective into slanted geometry.
 - **Keep the entire object inside the frame.** Avoid transparent glass bottles and shiny reflections, which every mesh model turns solid and opaque.
 
