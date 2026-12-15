@@ -5,7 +5,7 @@
     "date": "2026-12-15",
     "excerpt": "借測 MSI EdgeXpert 64GB 第三篇：拿同一批 16 張照片實測 Hunyuan3D 2.1、Hi3D、Direct3D-V3、Idol、PiXal3D、Grog3D 的速度、記憶體與形狀判讀，外加家政教室 3DGS 重建重點與踩坑紀錄。",
     "author": "Henry Chao",
-    "cover": "/assets/blog/cover-edgexpert-part3.jpg",
+    "cover": "/assets/blog/cover-edgexpert-part3b.jpg",
     "tags": [
       "EdgeXpert",
       "GB10",
@@ -25,7 +25,7 @@
     "date": "2026-12-15",
     "excerpt": "Testing six single-photo-to-3D models (Hunyuan3D 2.1, Hi3D, Direct3D-V3, Idol, PiXal3D, Grog3D) plus 3DGS home economics classroom scans on a borrowed MSI EdgeXpert 64GB.",
     "author": "Henry Chao",
-    "cover": "/assets/blog/cover-edgexpert-part3.jpg",
+    "cover": "/assets/blog/cover-edgexpert-part3b.jpg",
     "tags": [
       "EdgeXpert",
       "NVIDIA GB10",
