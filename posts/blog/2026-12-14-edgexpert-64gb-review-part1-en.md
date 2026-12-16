@@ -29,6 +29,9 @@ Mention "64GB of memory" and "tokens per second," and a lot of teachers probably
 
 You can picture a computer's **memory (RAM) as the size of your desk**. If your desk is too small, books spill onto the floor as soon as you open them, and larger documents or drawings won't fit at all. This machine has a massive 64GB desk (leaving about 55 GiB usable after system overhead), which lets you spread out an entire thick stack of curriculum materials—or even tens of thousands of words of text—all at once. As for **tok/s (tokens per second)** in spec sheets, **think of it simply as "how many word pieces the computer can write for you each second"**—the bigger the number, the faster it types out answers.
 
+![Four-panel comic: the teacher compares memory to desk size; a tiny desk can't hold the books, a wide desk can](/assets/blog/edgexpert-part1/comic-memory-desk-en.webp)
+*Comic: AI-generated (Google Gemini image model via Antigravity); dialogue added afterward*
+
 For an everyday teacher, what can putting a "big desk" like this in your classroom or office actually help with? Here are a few concrete examples from what I just ran on it myself:
 
 **1. Rewriting ultra-long teaching materials and debugging code right in the classroom**
@@ -142,6 +145,9 @@ Across the 16 everyday photos in `Hunyuan3D 2.1` (~6 s background removal, ~86 s
 - **Mediocre / Off-track**: Four glass bottles turned into opaque plastic with blotchy stains due to transparency and reflections; background removal on a cluttered desk kept only two foreground cups and erased the entire desk; a full desk photo flattened into a slanted slab.
 - **Outright Failures**: Whenever I **held a part in my hand** to photograph it (the robotic arm part and turntable), background removal fused my fingers right into the 3D mesh, turning hollow cutouts into a warped mess!
 
+![Four-panel comic: a student holds a part in hand for photo-to-3D, the hand ends up in the model, and the teacher says to set the part on a table](/assets/blog/edgexpert-part1/comic-hand-in-3d-en.webp)
+*Comic: AI-generated (Google Gemini image model via Antigravity); dialogue added afterward*
+
 ![Four-row comparison: original photo, background removed, 3D front, 3D side/back for chair, cat, bicycle, and statue](/assets/blog/edgexpert-part1/photo-to-3d.webp)
 *Four successful Hunyuan3D 2.1 runs: Original | Cutout | 3D Front | 3D Side/Back. Photo credits (Wikimedia Commons): Cebu Wooden chair.jpg / QueenCityCebu / CC BY-SA 4.0; Red tabby sitting on a cat house.jpg / Roc0ast3r / CC0; Kellner bicycle side view.JPG / User:Javier Carro / CC BY-SA 4.0; Augustus Bronze X23322 NAMAthens.jpg / Jebulon / CC0*
 
@@ -226,6 +232,9 @@ I always feel the failures are the most valuable part of a write-up. Here are fi
 
 **1. Blocking the air intake quietly slashes compute by nearly 20%**
 At first, I set the unit on my desk without noticing some clutter sitting right in front of the air intake. During a 30-minute burn-in test, compute dropped to 78.4 TFLOPS in the last 5 minutes, temperatures climbed to 90°C, clocks throttled down to 1,700 MHz, and power hovered at 54–61 W. Once I cleared the clutter and retested, clocks bounced right back to 2,090 MHz at 88 W, temperatures dropped to 84°C, and compute jumped to **93.9 TFLOPS (+19.8%)**—speeding up image generation and 14B video steps by 14–16% as well (LLM token generation barely budged, since that's memory-bandwidth bound). Whatever you do, keep the intake and airflow path completely clear!
+
+![Four-panel comic: books piled against the mini PC block its air intake and it slows down; the teacher spots it, the books are moved, and speed returns](/assets/blog/edgexpert-part1/comic-blocked-vent-en.webp)
+*Comic: AI-generated (Google Gemini image model via Antigravity); dialogue added afterward*
 
 **2. Cramming a 120B elephant into the living room froze the system for 14 minutes**
 Seeing 64GB of memory (~55 GiB usable), I got curious and tried loading the ~65 GB `gpt-oss:120b` model. Without any warning prompt, the entire machine froze completely unresponsive for about **14 minutes** until the kernel's out-of-memory killer finally stepped in and recovered it. Similarly, pushing 70B context to 48K threw an immediate HTTP 500 error. Even a big desk has edges—don't force-fit models that exceed usable memory.
