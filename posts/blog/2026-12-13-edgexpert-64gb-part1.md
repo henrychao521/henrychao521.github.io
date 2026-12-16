@@ -30,6 +30,9 @@ maker: false
 你可以把主機的**記憶體（RAM）想像成你辦公桌的桌面大小**。桌面太小，書一攤開就掉到地上，大一點的文件或圖畫根本放不下；這台主機有 64GB 的大書桌（扣掉系統本身佔用，實際可用大約 55 GiB），幾乎可以把厚厚一整疊教材、甚至好幾萬字的資料一次攤在桌上處理。而技術規格裡常看到的 **tok/s（Tokens per second），你可以直接想像成「電腦每秒鐘能幫你寫出幾個字詞片段」**——數字越大，它打字回答你的速度就越快。
 
 
+![四格漫畫：老師用書桌大小比喻記憶體，小桌子攤不開教材、大書桌可以一次攤開](/assets/blog/edgexpert-part1/comic-memory-desk.webp)
+*漫畫：AI 生成（Google Gemini 圖像模型，經 Antigravity），中文對白為後製*
+
 對一般老師來說，把這樣一台大書桌放在自己教室或辦公室裡，到底能幫忙做哪幾件事呢？我用自己最近實際拿它來跑的幾個案例來舉例：
 
 **1. 幫我們改寫超長教材、還能在教室裡做程式除錯**
@@ -144,6 +147,9 @@ maker: false
 - **直接失敗**：只要是**手拿著拍照**的零件（手臂零件、轉盤），去背都會把我的手一起融進模型裡，原本的鏤空結構整個糊掉扭曲！
 
 
+![四格漫畫：學生手拿零件拍照轉 3D，結果手也被做進模型，老師提醒把零件放桌上、手不要入鏡](/assets/blog/edgexpert-part1/comic-hand-in-3d.webp)
+*漫畫：AI 生成（Google Gemini 圖像模型，經 Antigravity），中文對白為後製*
+
 ![四列對照：原圖、去背、3D 正面、3D 側後方，物件為椅子、貓、腳踏車、雕像](/assets/blog/edgexpert-part1/photo-to-3d.webp)
 *Hunyuan3D 2.1 成功的四張：原圖｜去背｜3D 正面｜3D 側後方。照片出處（Wikimedia Commons）：Cebu Wooden chair.jpg／QueenCityCebu／CC BY-SA 4.0；Red tabby sitting on a cat house.jpg／Roc0ast3r／CC0；Kellner bicycle side view.JPG／User:Javier Carro／CC BY-SA 4.0；Augustus Bronze X23322 NAMAthens.jpg／Jebulon／CC0*
 
@@ -222,6 +228,9 @@ maker: false
 **1. 進風口被雜物擋住，算力直接掉快兩成**
 一開始我把主機放在桌上，進風口不小心被旁邊雜物擋住都沒發現。跑 30 分鐘燒機測試，最後 5 分鐘算力竟然掉到只有 78.4 TFLOPS、溫度衝上 90°C、時脈降到 1,700 MHz、功耗卡在 54～61 W！後來把雜物移開再測，時脈立刻回到 2,090 MHz、功耗 88 W、溫度降到 84°C，算力直接跳回 **93.9 TFLOPS（多了 19.8%）**，連帶生圖跟 14B 影片每步速度都快了 14～16%（倒是 LLM 生成幾乎沒變，因為瓶頸在記憶體頻寬）。所以大家擺放主機時，進風散熱空間千萬別塞滿東西！
 
+
+![四格漫畫：主機旁堆滿書擋住進風口越跑越慢，老師找出原因，搬開書本後散熱恢復](/assets/blog/edgexpert-part1/comic-blocked-vent.webp)
+*漫畫：AI 生成（Google Gemini 圖像模型，經 Antigravity），中文對白為後製*
 
 **2. 硬塞 120B 級大象進客廳，整台當機無回應 14 分鐘**
 因為看它有 64GB（系統實際可用約 55 GiB），我手癢試著把約 65 GB 的 `gpt-oss:120b` 硬塞進去，結果沒有任何警告提示，整台主機直接無回應卡死大約 **14 分鐘**，直到系統核心的記憶體保護機制把它強制砍掉才自己恢復。70B 上下文開到 48K 也是直接噴 HTTP 500。大家一定要注意，大書桌還是有邊界的，放不下的模型別硬撐 XD。
