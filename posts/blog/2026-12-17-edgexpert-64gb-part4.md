@@ -43,7 +43,7 @@ maker: false
 
 這邊先上本集影片，影片裡的旁白用的是 AI 語音（中文為曉臻、英文為 Andrew），不是我本人的聲音；裡面機器人與 Isaac Sim 的畫面是模擬器算圖，世界模型與後續重建畫面則全都是 AI 生成，不是實拍畫面。
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/s5EQJCT0mSU" title="EdgeXpert 64GB 實測｜ROS 2 機器人模擬與世界模型" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe style="position:absolute;inset:0;width:100%;height:100%" src="https://www.youtube.com/embed/BtPxM1KNb1w" title="EdgeXpert 64GB 實測｜ROS 2 機器人模擬與世界模型" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen></iframe></div>
 
 ---
 
