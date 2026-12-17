@@ -1,5 +1,47 @@
 [
   {
+    "slug": "2026-12-17-edgexpert-64gb-part4",
+    "title": "[實測筆記] 借測 MSI EdgeXpert 64GB（第四篇）：ROS 2 機器人模擬、Isaac Sim 與世界模型能變 3D 嗎？",
+    "date": "2026-12-17",
+    "excerpt": "還機前最後一天把 ROS 2＋Gazebo 四足模擬、Isaac Sim 5.1 與 Matrix-Game 2.0、V-JEPA 2 世界模型一次補測完。從硬伺服打滑踩坑到世界模型繞圈重建 3D 的假高分陷阱，完整實測紀錄與踩坑筆記。",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part4.jpg",
+    "tags": [
+      "EdgeXpert",
+      "GB10",
+      "ROS 2",
+      "Gazebo",
+      "Isaac Sim",
+      "世界模型",
+      "3DGS"
+    ],
+    "level": "⭐⭐ 中階",
+    "hours": "閱讀約 12 分鐘",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
+    "slug": "2026-12-17-edgexpert-64gb-review-part4-en",
+    "title": "[Lab Notes] Testing a Loaner MSI EdgeXpert 64GB (Part 4): ROS 2 Robot Simulation, Isaac Sim, and Whether World Models Can Become 3D",
+    "date": "2026-12-17",
+    "excerpt": "On my last day with the borrowed MSI EdgeXpert 64GB, I moved my own quadruped robot into ROS 2 and Gazebo, benchmarked Isaac Sim 5.1, tested Matrix-Game 2.0 and V-JEPA 2, and checked whether world-model footage can actually be rebuilt into 3D.",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-edgexpert-part4.jpg",
+    "tags": [
+      "EdgeXpert",
+      "NVIDIA GB10",
+      "ROS 2",
+      "Gazebo",
+      "Isaac Sim",
+      "World Models",
+      "3DGS"
+    ],
+    "level": "⭐⭐ Intermediate",
+    "hours": "~15 min read",
+    "category": "專案分享",
+    "maker": false
+  },
+  {
     "slug": "2026-12-15-edgexpert-64gb-part3",
     "title": "[實測筆記] 借測 MSI EdgeXpert 64GB（第三篇）：照片轉 3D 六模型實測與 3DGS 空間掃描",
     "date": "2026-12-15",
