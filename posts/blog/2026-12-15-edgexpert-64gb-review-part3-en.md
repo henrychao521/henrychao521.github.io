@@ -16,6 +16,8 @@ translation_of: "2026-12-15-edgexpert-64gb-part3"
 
 *中文版：[閱讀中文版](/posts/blog/2026-12-15-edgexpert-64gb-part3.html)*
 
+*Next: [Part 4: ROS 2 robot simulation and world models](/posts/blog/2026-12-17-edgexpert-64gb-review-part4-en.html)*
+
 *This is part 3 of the series. Earlier: [Part 1](/posts/blog/2026-12-14-edgexpert-64gb-review-part1-en.html), [Part 2](/posts/blog/2026-12-14-edgexpert-64gb-review-part2-en.html)*
 
 First, let me be completely upfront: this MSI EdgeXpert 64GB is on loan for testing—it is not a sponsored post. After Parts 1 and 2 went live, I finally finished running a full batch of five new single-photo-to-3D models on the EdgeXpert—**Idol**, **Grog3D**, **PiXal3D**, **Hi3D**, and **Direct3D-V3**—and lined them up against **Hunyuan3D 2.1** using the exact same 16 photos. Because the new test changed a lot of my earlier impressions, I also re-cut Episode 5 of the video series (now v3).

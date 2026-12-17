@@ -14,6 +14,8 @@ maker: false
 
 *English version: [Read this post in English](/posts/blog/2026-12-15-edgexpert-64gb-review-part3-en.html)*
 
+*下一篇：[第四篇：ROS 2 機器人模擬與世界模型](/posts/blog/2026-12-17-edgexpert-64gb-part4.html)*
+
 *這是系列第三篇，前兩篇：[第一篇](/posts/blog/2026-12-13-edgexpert-64gb-part1.html)、[第二篇](/posts/blog/2026-12-14-edgexpert-64gb-part2.html)*
 
 前兩篇上線之後，這幾天剛好把照片轉 3D 的幾個新模型全部跑完一輪，連帶把實測系列的第五支影片也重剪了（現在是 v3 版本）。想說趁記憶還熱騰騰的，把這波在借測的 MSI EdgeXpert 64GB（NVIDIA GB10 晶片）上測出來的完整數字跟踩坑心得整理上來。
