@@ -263,6 +263,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/amb82-pantilt-cam/',
     gradient: 'from-emerald-800 via-teal-600 to-slate-700',
   },
+  'quad-sim': {
+    theme: 'sim', featured: true, emoji: '🤖',
+    title: '四足機器人模擬與測試平台 — 先在電腦裡走，再上實機',
+    blurb: '用 MuJoCo 物理模擬測試自己設計的四足／六足機器人：換腿長、步態、載重就能比較穩定裕度與馬達出力，也能把實機指令先在模擬裡重播。另有強化學習走路（設計圖尺寸重練）、用鏡頭自己走完房間的回放、3D 組裝圖、快速上手與程式手冊。模擬值相對比較可信，絕對值約 ±30%。',
+    tags: ['MuJoCo 模擬', '強化學習走路', 'AMB82-MINI 四足', '3D 組裝與手冊'],
+    demo: 'https://henrychao521.github.io/quad-sim/',
+    gradient: 'from-teal-700 via-emerald-600 to-slate-800',
+  },
   'k230-workshop-tools': {
     theme: 'maker', featured: true, emoji: '🛠️',
     title: '工坊工具辨識 — K230 AI 相機的資料收集工具鏈',
@@ -303,6 +311,7 @@ const FEATURED_ORDER = [
   'token-meter',
   'skycam',
   'amb82-pantilt-cam',
+  'quad-sim',
   'k230-workshop-tools',
   'pedometer-lab',
   'terrain-gp',
