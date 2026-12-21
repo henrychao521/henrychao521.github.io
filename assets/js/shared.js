@@ -159,6 +159,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/island-rush/game/',
     gradient: 'from-teal-600 via-sky-700 to-slate-900',
   },
+  'meme-brawler': {
+    theme: 'game', featured: true, emoji: '🥊',
+    title: '迷因大亂鬥 — 原創 2.5D 多人屬性格鬥',
+    blurb: '爆氣哥、已讀冰、斷線俠、翻桌仔四位原創角色的格鬥遊戲：最多 8 人混戰，可以加電腦玩家，另有闖關（6 關＋獎勵關）、生存和練習模式。六種屬性互相克制，還有異常狀態、同隊合體和可以撿起來用的武器道具。鍵盤雙人、手把、手機觸控都能玩，配樂為 AI 生成。電腦與手機瀏覽器直接玩，iPhone App 製作中。',
+    tags: ['最多 8 人混戰', '六屬性相剋與合體', '闖關／生存／練習', '手把與手機觸控'],
+    demo: 'https://meme-brawler.pages.dev/',
+    gradient: 'from-orange-700 via-red-700 to-slate-900',
+  },
   'terrain-gp': {
     theme: 'sim', featured: true, emoji: '🏎️',
     title: 'Terrain GP — 開著方程式賽車跑臺北街道',
@@ -316,6 +324,7 @@ const FEATURED_ORDER = [
   'pedometer-lab',
   'terrain-gp',
   'island-rush',
+  'meme-brawler',
   'camera-looks',
   'x5-roomtour-viewer',
   'home-econ-3dgs-sunlight',
@@ -343,5 +352,6 @@ const THEME_NAMES = {
   platform: '🌐 即時資訊平台',
   film:     '🎬 AI 自動影像製作',
   maker:    '🔧 手作硬體專案',
+  game:     '🎮 遊戲',
   misc:     '📦 其他',
 };
