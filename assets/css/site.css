@@ -315,3 +315,6 @@ button { font: inherit; cursor: pointer; }
 .wp-excerpt p { display: inline; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* 2026-12-23 鍵盤操作焦點框 */
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
