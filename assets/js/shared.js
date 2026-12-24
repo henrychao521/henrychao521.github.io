@@ -167,6 +167,14 @@ const PROJECT_META = {
     demo: 'https://meme-brawler.pages.dev/',
     gradient: 'from-orange-700 via-red-700 to-slate-900',
   },
+  'er-shift': {
+    theme: 'game', featured: true, emoji: '🚑',
+    title: '值班急診室：搶救倒數 — 急診值班排程模擬',
+    blurb: '你是急診值班醫師，同一時間只能做一件事：問診、處置、判讀報告、寫病歷都要花時間，病床清消也要時間。6 張病床、15 種病例依五級檢傷分級進來，還要應付家屬鬧事、主任催病歷和家人訊息，顧好體力、壓力與飽足，撐到交班拿評等。白班、小夜、大夜三種班別，一班約 3～4 分鐘。虛構的排程遊戲，不是醫療建議；插圖為 AI 生成。電腦與手機瀏覽器直接玩，iPhone App 製作中。',
+    tags: ['單線排程決策', '五級檢傷 15 種病例', '三種班別與交班評等', '手機直式可玩'],
+    demo: 'https://er-shift-game.pages.dev/',
+    gradient: 'from-teal-700 via-cyan-800 to-slate-900',
+  },
   'terrain-gp': {
     theme: 'sim', featured: true, emoji: '🏎️',
     title: 'Terrain GP — 開著方程式賽車跑臺北街道',
@@ -325,6 +333,7 @@ const FEATURED_ORDER = [
   'terrain-gp',
   'island-rush',
   'meme-brawler',
+  'er-shift',
   'camera-looks',
   'x5-roomtour-viewer',
   'home-econ-3dgs-sunlight',
