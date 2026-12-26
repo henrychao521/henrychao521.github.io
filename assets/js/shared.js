@@ -167,6 +167,14 @@ const PROJECT_META = {
     demo: 'https://meme-brawler.pages.dev/',
     gradient: 'from-orange-700 via-red-700 to-slate-900',
   },
+  'math-worksheets': {
+    theme: 'teaching', featured: true, emoji: '📐',
+    title: '數學動畫課 學習單',
+    blurb: '搭配數學動畫課的可列印學習單，目前有一元一次方程式和畢氏定理各三份。每份 A4 兩頁，第一頁是題目，第二頁是詳解：用天平解方程式、在方格紙上比較正方形面積、判斷哪一邊是斜邊，先自己做完再對答案。PDF 可直接開啟、下載或列印。',
+    tags: ['A4 可列印', '附詳解', '一元一次方程式', '畢氏定理'],
+    demo: 'https://henrychao521.github.io/math-worksheets/',
+    gradient: 'from-emerald-700 via-teal-800 to-slate-900',
+  },
   'er-shift': {
     theme: 'game', featured: true, emoji: '🚑',
     title: '醫師不下班 — 真實職業體驗模擬',
@@ -339,6 +347,7 @@ const FEATURED_ORDER = [
   'home-econ-3dgs-sunlight',
   'pc13110-platform',
   'livingtech-tools',
+  'math-worksheets',
   'coding-dojo',
   'ai-physics-demos',
   'grip-coach',
