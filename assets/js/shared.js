@@ -143,6 +143,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/xindian-flood-sim/overview/',
     gradient: 'from-sky-600 via-cyan-700 to-blue-900',
   },
+  'su-song-clock-tower': {
+    theme: 'sim', featured: true, emoji: '🕰️',
+    title: '北宋水運儀象臺 — 可以拆開看的 3D 天文鐘塔',
+    blurb: '九百多年前，蘇頌用一個水輪同時帶動報時木人、星圖球和觀測儀器。拖曳轉視角、一格一格看擒縱怎麼放行、把整座塔拆開，也可以跳到不同時辰看望筒對準太陽和星星。機構依《新儀象法要》整理，哪些簡化了都寫在說明裡；建築外觀是示意，不是復原圖。',
+    tags: ['擒縱與齒輪傳動', '真實恆星與中國星官', '可拆解 3D', '手機可玩'],
+    demo: 'https://henrychao521.github.io/su-song-clock-tower/',
+    gradient: 'from-amber-700 via-stone-800 to-slate-900',
+  },
   'camera-looks': {
     theme: 'aiworks', featured: true, emoji: '📷',
     title: '手邊相機配方本 — GR IV／GR IIIx／RX100 VII',
@@ -342,6 +350,7 @@ const FEATURED_ORDER = [
   'island-rush',
   'meme-brawler',
   'er-shift',
+  'su-song-clock-tower',
   'camera-looks',
   'x5-roomtour-viewer',
   'home-econ-3dgs-sunlight',
