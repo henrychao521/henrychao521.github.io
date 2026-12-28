@@ -191,6 +191,14 @@ const PROJECT_META = {
     demo: 'https://er-shift-game.pages.dev/',
     gradient: 'from-teal-700 via-cyan-800 to-slate-900',
   },
+  'teacher-shift': {
+    theme: 'game', featured: true, emoji: '🏫',
+    title: '老師不下班 — 真實職業體驗模擬',
+    blurb: '不下班系列。你是國小、國中或高中的導師，同一時間只能做一件事：照課表上課之外，還要處理學生突發狀況、留紀錄、改作業、備課、回家長訊息和上級交辦。國小是包班制，國中、高中可選國文、數學、生活科技等任教科別。顧好體力、壓力與家庭，放學後看帳面工時和真正工時差多少，也可以一天接一天玩完一學年。虛構的遊戲內容，制度流程經過簡化，不是法律或申訴建議；插圖為 AI 生成。電腦與手機瀏覽器直接玩，iPhone、iPad 版已在台灣 App Store 免費上架。',
+    tags: ['單線排程決策', '國小／國中／高中', '帳面與真正工時', '手機直式可玩'],
+    demo: 'https://teacher-shift-game.pages.dev/',
+    gradient: 'from-emerald-800 via-green-900 to-slate-900',
+  },
   'terrain-gp': {
     theme: 'sim', featured: true, emoji: '🏎️',
     title: 'Terrain GP — 開著方程式賽車跑臺北街道',
@@ -350,6 +358,7 @@ const FEATURED_ORDER = [
   'island-rush',
   'meme-brawler',
   'er-shift',
+  'teacher-shift',
   'su-song-clock-tower',
   'camera-looks',
   'x5-roomtour-viewer',
