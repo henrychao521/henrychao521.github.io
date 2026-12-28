@@ -335,6 +335,30 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/esp32-camera-display/',
     gradient: 'from-cyan-600 via-teal-600 to-emerald-700',
   },
+  'scan2cad': {
+    theme: 'twin', featured: true, emoji: '📐',
+    title: 'scan2cad — 3D 掃描自動重繪成 CAD',
+    blurb: '開發紀錄：把教室的 3D 掃描自動重繪成可編輯的 CAD，連尺寸算錯後的更正也留著。',
+    tags: ['開發紀錄', '3D 高斯潑濺', 'CAD 自動重繪', '尺寸驗證'],
+    demo: 'https://henrychao521.github.io/scan2cad/',
+    gradient: 'from-orange-500 via-amber-600 to-slate-700',
+  },
+  'onshape-tutorials': {
+    theme: 'aiworks', featured: true, emoji: '🧪',
+    title: '實驗紀錄：AI 重做 Onshape 教學',
+    blurb: '還在測試，成果不理想。記下 AI 操作 Onshape 時哪裡失敗、後來換了什麼方法。',
+    tags: ['實驗紀錄', '測試中', 'Onshape', '失敗紀錄'],
+    demo: 'https://henrychao521.github.io/onshape-tutorials/',
+    gradient: 'from-sky-600 via-blue-700 to-slate-800',
+  },
+  'livingtech-films': {
+    theme: 'film', featured: true, emoji: '🎬',
+    title: '生活科技教室・五支分鏡短片',
+    blurb: '同一批木作課素材，剪成五種電影風格。有成片、分鏡和做法，學生臉部已模糊。',
+    tags: ['五種電影風格', '分鏡腳本', '自動剪輯', '臉部模糊'],
+    demo: 'https://henrychao521.github.io/livingtech-films/',
+    gradient: 'from-rose-600 via-fuchsia-700 to-indigo-700',
+  },
   'henrychao521.github.io': {
     theme: 'misc', featured: false, emoji: '🦦',
     title: '本站原始碼',
@@ -363,6 +387,7 @@ const FEATURED_ORDER = [
   'camera-looks',
   'x5-roomtour-viewer',
   'home-econ-3dgs-sunlight',
+  'scan2cad',
   'pc13110-platform',
   'livingtech-tools',
   'math-worksheets',
@@ -378,6 +403,8 @@ const FEATURED_ORDER = [
   'xindian-flood-sim',
   'living-portal',
   'project-lab-film',
+  'livingtech-films',
+  'onshape-tutorials',
 ];
 
 const THEME_NAMES = {
