@@ -359,6 +359,14 @@ const PROJECT_META = {
     demo: 'https://henrychao521.github.io/livingtech-films/',
     gradient: 'from-rose-600 via-fuchsia-700 to-indigo-700',
   },
+  'servo-arm': {
+    theme: 'sim', featured: true, emoji: '🦾',
+    title: 'SG90-Arm — 五種致動器的機械手臂紀錄',
+    blurb: '寫幾行程式，看 3D 手臂怎麼動。五種馬達各設計一支，目前是設計與模擬。',
+    tags: ['機械手臂', 'Arduino 程式', '3D 預覽', '五種致動器'],
+    demo: 'https://henrychao521.github.io/servo-arm/',
+    gradient: 'from-blue-600 via-indigo-700 to-slate-900',
+  },
   'henrychao521.github.io': {
     theme: 'misc', featured: false, emoji: '🦦',
     title: '本站原始碼',
@@ -397,6 +405,7 @@ const FEATURED_ORDER = [
   'esp32-camera-display',
   'shadowless-lamp-sim',
   'lattice-hinge-designer',
+  'servo-arm',
   'taiwan-engineering-geo',
   'emt-course-site',
   'taiwan-housing-dashboard',
