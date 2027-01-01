@@ -1,5 +1,50 @@
 [
   {
+    "slug": "2027-01-01-amb82-pantilt-full-tutorial",
+    "title": "[完整教學] 從一包零件到會轉頭的鏡頭：AMB82-MINI 雲台組裝、燒錄、寫程式、無線更新",
+    "date": "2027-01-01",
+    "excerpt": "用一台會左右轉、上下點頭的鏡頭，把整套流程走一遍：焊分線板、鎖馬達、用 USB 線第一次燒錄、用文字和積木各改一個程式、四關確認，最後改用 Wi-Fi 更新。附中英文影片、列印檔和 16 頁的教學手冊 PDF。",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-amb82-gimbal.jpg",
+    "tags": [
+      "AMB82-MINI",
+      "雲台",
+      "伺服馬達",
+      "積木程式",
+      "Arduino",
+      "OTA",
+      "無線燒錄",
+      "3D列印"
+    ],
+    "level": "⭐⭐ 中階",
+    "hours": "閱讀約 8 分鐘",
+    "category": "專案分享",
+    "order": 1,
+    "maker": true
+  },
+  {
+    "slug": "2027-01-01-amb82-pantilt-full-tutorial-en",
+    "title": "[Full tutorial] Build an AMB82-MINI pan-tilt camera: assembly, flashing, coding and wireless updates",
+    "date": "2027-01-01",
+    "excerpt": "One small camera that turns and nods, used to walk through the whole workflow: wiring, mounting the servos, the first USB flash, editing one program in text and one in blocks, four checks, then updating over Wi-Fi. With video and print files.",
+    "author": "Henry Chao",
+    "cover": "/assets/blog/cover-amb82-gimbal.jpg",
+    "tags": [
+      "AMB82-MINI",
+      "pan-tilt",
+      "servo",
+      "block coding",
+      "Arduino",
+      "OTA",
+      "3D printing"
+    ],
+    "level": "⭐⭐ Intermediate",
+    "hours": "8 min read",
+    "category": "專案分享",
+    "order": 2,
+    "maker": true
+  },
+  {
     "slug": "2026-12-17-edgexpert-64gb-part4",
     "title": "[實測筆記] 借測 MSI EdgeXpert 64GB（第四篇）：ROS 2 機器人模擬、Isaac Sim 與世界模型能變 3D 嗎？",
     "date": "2026-12-17",
